@@ -1,0 +1,5 @@
+Consider a minimum password length of 8 characters as a general guide
+Generate passwords randomly where feasible.
+Avoid using the same password twice (e.g. across multiple user accounts and/or software systems).
+Avoid character repetition, keyboard patterns, dictionary words, and sequential letters or numbers.
+Avoid using information that is or might become publicly associated with the user or the account, such as the user name, ancestors' names, or dates.
